@@ -1,0 +1,7 @@
+data/
+.roo/
+.idea/
+.qodo
+/._.DS_Store
+/._main.ipynb
+/test.py.bak
